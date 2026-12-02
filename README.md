@@ -103,9 +103,9 @@
 ## 本周编码统计（WakaTime）
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C243%20hrs%2013%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C247%20hrs%2010%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-963%20hrs%2019%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-975%20hrs%2015%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8CHello%20World%E3%80%8D%E8%B5%B7%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-3.54%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue?style=flat)
 
@@ -115,45 +115,45 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Swift                    21 hrs 46 mins      ███████████████░░░░░░░░░░   59.53 % 
-Other                    10 hrs 35 mins      ███████░░░░░░░░░░░░░░░░░░   28.93 % 
-Markdown                 3 hrs 21 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.18 % 
-JavaScript               22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.03 % 
-Text                     17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.81 % 
+Swift                    17 hrs 59 mins      ████████████░░░░░░░░░░░░░   48.37 % 
+Other                    16 hrs 44 mins      ███████████░░░░░░░░░░░░░░   45.02 % 
+Markdown                 1 hr 58 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.29 % 
+Text                     17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.80 % 
+HTML                     10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 % 
 
 🔥 编辑器: 
-VS Code                  16 hrs 52 mins      ████████████░░░░░░░░░░░░░   46.14 % 
-Opencode Cli             16 hrs 8 mins       ███████████░░░░░░░░░░░░░░   44.12 % 
-Antigravity Desktop      2 hrs 44 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.50 % 
-OpenCode                 31 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.42 % 
-Antigravity              17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.82 % 
+VS Code                  22 hrs 13 mins      ███████████████░░░░░░░░░░   59.77 % 
+Antigravity Desktop      7 hrs 20 mins       █████░░░░░░░░░░░░░░░░░░░░   19.75 % 
+Opencode Cli             6 hrs 54 mins       █████░░░░░░░░░░░░░░░░░░░░   18.58 % 
+OpenCode                 22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.99 % 
+Antigravity              20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.90 % 
 
 💻 操作系统: 
-Mac                      36 hrs 35 mins      █████████████████████████   100.00 % 
+Mac                      37 hrs 10 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 35 hrs 27 mins (96.91%)
+⏱ AI Coding Time: 35 hrs 51 mins (96.43%)
 
-✍️ 9,894 lines written by AI, 104 lines written by hand (98.96% AI-written)
+✍️ 3,926 lines written by AI, 105 lines written by hand (97.4% AI-written)
 
-🔤 24,288,281 Input Tokens, 5,105,820 Output Tokens
+🔤 14,896,369 Input Tokens, 2,782,041 Output Tokens
 
-💵 $2402.40 Estimated AI Cost This Week
+💵 $1278.91 Estimated AI Cost This Week
 
-🧠 162 AI Sessions, 470 AI Prompts
+🧠 130 AI Sessions, 452 AI Prompts
 
-DeepSeek                 10,477 lines        █████████████████████████   100.00 % 
+DeepSeek                 4,031 lines         █████████████████████████   100.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.96% of written lines came from AI
-📝 Concise Prompter — average 419 characters per prompt
+🤖 AI-Driven — 97.4% of written lines came from AI
+📝 Concise Prompter — average 249 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 1.11% of changed lines were hand-edited
+🚀 High AI Trust — 2.89% of changed lines were hand-edited
 ```
 
 **我最常使用 Vue** 
@@ -169,7 +169,7 @@ Dockerfile               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 01/12/2026 16:23:53 UTC
+ Last Updated on 02/12/2026 21:50:30 UTC
 <!--END_SECTION:waka-->
 
 ## GitHub 统计

@@ -103,11 +103,11 @@
 ## 本周编码统计（WakaTime）
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C257%20hrs%201%20min-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C258%20hrs%2017%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C014%20hrs%204%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C018%20hrs%2029%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8CHello%20World%E3%80%8D%E8%B5%B7%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-3.56%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8CHello%20World%E3%80%8D%E8%B5%B7%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-3.64%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue?style=flat)
 
 📊 **本周消耗时间** 
 
@@ -115,43 +115,43 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Other                    13 hrs 29 mins      ██████████████████████░░░   87.95 % 
-Swift                    1 hr 1 min          ██░░░░░░░░░░░░░░░░░░░░░░░   06.64 % 
-JavaScript               27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.02 % 
-JSON                     13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.49 % 
-CSS                      7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
+Other                    15 hrs 18 mins      █████████████████████░░░░   82.40 % 
+Swift                    1 hr 40 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.02 % 
+Markdown                 28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.57 % 
+JavaScript               27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.49 % 
+TypeScript               15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.37 % 
 
 🔥 编辑器: 
-Antigravity Desktop      13 hrs 37 mins      ███████████████████████░░   90.95 % 
-VS Code                  39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.35 % 
-Trae                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.71 % 
-Claude Code              8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.89 % 
-Codex Vscode             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
+Antigravity Desktop      14 hrs 13 mins      ████████████████████░░░░░   78.19 % 
+VS Code                  3 hrs 15 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.92 % 
+Trae                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.06 % 
+Claude Code              8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.73 % 
+Codex Vscode             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 
 💻 操作系统: 
-Mac                      14 hrs 5 mins       ████████████████████████░   94.06 % 
-Windows                  53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.94 % 
+Mac                      17 hrs 18 mins      ████████████████████████░   95.11 % 
+Windows                  53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.89 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 hrs 18 mins (95.54%)
+⏱ AI Coding Time: 17 hrs 31 mins (96.33%)
 
 ✍️ 0 lines written by AI, 831 lines written by hand (0.0% AI-written)
 
-🔤 1,536,225 Input Tokens, 121,233 Output Tokens
+🔤 1,605,219 Input Tokens, 123,494 Output Tokens
 
-💵 $6.51 Estimated AI Cost This Week
+💵 $6.74 Estimated AI Cost This Week
 
-🧠 43 AI Sessions, 147 AI Prompts
+🧠 55 AI Sessions, 189 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 85 characters per prompt
+📝 Concise Prompter — average 115 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
@@ -159,17 +159,17 @@ DeepSeek                 0 lines             ░░░░░░░░░░░�
 **我最常使用 Vue** 
 
 ```text
-JavaScript               8 repos             █████░░░░░░░░░░░░░░░░░░░░   20.51 % 
-TypeScript               7 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.95 % 
-Python                   4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.26 % 
-Dart                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.56 % 
-Shell                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.56 % 
+JavaScript               8 repos             █████░░░░░░░░░░░░░░░░░░░░   20.00 % 
+TypeScript               8 repos             █████░░░░░░░░░░░░░░░░░░░░   20.00 % 
+Python                   4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
+Dart                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.50 % 
+Shell                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.50 % 
 ```
 
 
 
 
- Last Updated on 12/12/2026 14:59:16 UTC
+ Last Updated on 13/12/2026 13:42:29 UTC
 <!--END_SECTION:waka-->
 
 ## GitHub 统计

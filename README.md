@@ -103,9 +103,9 @@
 ## 本周编码统计（WakaTime）
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C259%20hrs%2056%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C262%20hrs%2046%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C021%20hrs%2042%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C027%20hrs%2044%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8CHello%20World%E3%80%8D%E8%B5%B7%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-3.65%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue?style=flat)
 
@@ -115,42 +115,42 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Other                    33 hrs 23 mins      █████████████████████░░░░   85.34 % 
-Swift                    1 hr 54 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.88 % 
-Bash                     1 hr 39 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.23 % 
-Markdown                 42 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.81 % 
-Dart                     42 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.80 % 
+Other                    28 hrs 16 mins      █████████████████████░░░░   83.13 % 
+Swift                    1 hr 54 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.61 % 
+Bash                     1 hr 39 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.86 % 
+Markdown                 42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.09 % 
+Dart                     42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.07 % 
 
 🔥 编辑器: 
-Antigravity Desktop      29 hrs 58 mins      ███████████████████░░░░░░   76.60 % 
-VS Code                  9 hrs               ██████░░░░░░░░░░░░░░░░░░░   23.02 % 
-Codex Vscode             7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.34 % 
-OpenCode                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+Antigravity Desktop      24 hrs 52 mins      ██████████████████░░░░░░░   73.14 % 
+VS Code                  8 hrs 59 mins       ███████░░░░░░░░░░░░░░░░░░   26.42 % 
+Codex Vscode             7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
+OpenCode                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 Antigravity              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 💻 操作系统: 
-Mac                      39 hrs 8 mins       █████████████████████████   100.00 % 
+Mac                      34 hrs              █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 38 hrs 58 mins (99.59%)
+⏱ AI Coding Time: 33 hrs 50 mins (99.53%)
 
 ✍️ 1,071 lines written by AI, 1 lines written by hand (99.91% AI-written)
 
-🔤 3,087,213 Input Tokens, 286,237 Output Tokens
+🔤 3,047,826 Input Tokens, 262,478 Output Tokens
 
-💵 $46.61 Estimated AI Cost This Week
+💵 $46.13 Estimated AI Cost This Week
 
-🧠 91 AI Sessions, 388 AI Prompts
+🧠 81 AI Sessions, 343 AI Prompts
 
 GPT                      1,071 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.91% of written lines came from AI
-📝 Concise Prompter — average 197 characters per prompt
+📝 Concise Prompter — average 200 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0.19% of changed lines were hand-edited
 ```
@@ -168,7 +168,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 14/12/2026 14:40:19 UTC
+ Last Updated on 15/12/2026 19:44:42 UTC
 <!--END_SECTION:waka-->
 
 ## GitHub 统计

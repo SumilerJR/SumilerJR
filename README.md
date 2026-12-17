@@ -115,44 +115,44 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Other                    25 hrs 31 mins      ███████████████████░░░░░░   77.07 % 
-Swift                    3 hrs 10 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.58 % 
-Bash                     1 hr 39 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.99 % 
-Markdown                 42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.14 % 
-Dart                     42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.13 % 
+Other                    21 hrs 59 mins      █████████████████░░░░░░░░   69.57 % 
+Swift                    4 hrs 2 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.78 % 
+Bash                     1 hr 39 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.23 % 
+Python                   1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.35 % 
+Markdown                 42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.25 % 
 
 🔥 编辑器: 
-Antigravity Desktop      18 hrs 5 mins       ██████████████░░░░░░░░░░░   54.65 % 
-VS Code                  14 hrs 33 mins      ███████████░░░░░░░░░░░░░░   43.97 % 
-Antigravity              18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.93 % 
-Codex Vscode             7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.40 % 
+VS Code                  19 hrs 32 mins      ███████████████░░░░░░░░░░   61.78 % 
+Antigravity Desktop      11 hrs 13 mins      █████████░░░░░░░░░░░░░░░░   35.51 % 
+Antigravity              27 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.46 % 
+Codex Vscode             22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.20 % 
 OpenCode                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 💻 操作系统: 
-Mac                      33 hrs 6 mins       █████████████████████████   100.00 % 
+Mac                      31 hrs 36 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 32 hrs 57 mins (99.52%)
+⏱ AI Coding Time: 31 hrs 27 mins (99.49%)
 
-✍️ 1,071 lines written by AI, 1 lines written by hand (99.91% AI-written)
+✍️ 2,538 lines written by AI, 1 lines written by hand (99.96% AI-written)
 
-🔤 2,294,236 Input Tokens, 271,390 Output Tokens
+🔤 3,809,806 Input Tokens, 431,912 Output Tokens
 
-💵 $44.00 Estimated AI Cost This Week
+💵 $77.53 Estimated AI Cost This Week
 
-🧠 88 AI Sessions, 339 AI Prompts
+🧠 86 AI Sessions, 310 AI Prompts
 
-GPT                      1,071 lines         █████████████████████████   100.00 % 
+GPT                      2,538 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.91% of written lines came from AI
-📝 Concise Prompter — average 207 characters per prompt
+🤖 AI-Driven — 99.96% of written lines came from AI
+📝 Concise Prompter — average 330 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.19% of changed lines were hand-edited
+🚀 High AI Trust — 0.08% of changed lines were hand-edited
 ```
 
 **我最常使用 Vue** 
@@ -168,7 +168,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 16/12/2026 11:52:33 UTC
+ Last Updated on 17/12/2026 06:18:46 UTC
 <!--END_SECTION:waka-->
 
 ## GitHub 统计

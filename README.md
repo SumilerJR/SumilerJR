@@ -107,7 +107,7 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C055%20hrs%2010%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8CHello%20World%E3%80%8D%E8%B5%B7%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-3.68%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8CHello%20World%E3%80%8D%E8%B5%B7%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-3.69%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue?style=flat)
 
 📊 **本周消耗时间** 
 
@@ -115,43 +115,41 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Other                    16 hrs 41 mins      █████████████████████░░░░   82.21 % 
-Swift                    2 hrs 13 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.98 % 
-Python                   1 hr 15 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.17 % 
-XML                      5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.48 % 
-YAML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
+Other                    13 hrs 32 mins      ███████████████████████░░   92.98 % 
+Swift                    59 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.80 % 
+YAML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
+JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🔥 编辑器: 
-VS Code                  17 hrs 35 mins      ██████████████████████░░░   86.68 % 
-Antigravity Desktop      1 hr 49 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.96 % 
-Antigravity              38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.14 % 
-Codex Vscode             14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
+VS Code                  12 hrs 24 mins      █████████████████████░░░░   85.21 % 
+Antigravity Desktop      1 hr 40 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.45 % 
+Antigravity              29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.34 % 
 
 💻 操作系统: 
-Mac                      20 hrs 17 mins      █████████████████████████   100.00 % 
+Mac                      14 hrs 33 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 20 hrs 10 mins (99.4%)
+⏱ AI Coding Time: 14 hrs 33 mins (100.0%)
 
-✍️ 1,467 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 1,633,874 Input Tokens, 216,668 Output Tokens
+🔤 82,491 Input Tokens, 34,486 Output Tokens
 
-💵 $34.75 Estimated AI Cost This Week
+💵 $0.79 Estimated AI Cost This Week
 
-🧠 40 AI Sessions, 171 AI Prompts
+🧠 29 AI Sessions, 123 AI Prompts
 
-GPT                      1,467 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 321 characters per prompt
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
+📝 Concise Prompter — average 136 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 **我最常使用 Vue** 
@@ -167,7 +165,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 23/12/2026 06:23:14 UTC
+ Last Updated on 24/12/2026 06:32:05 UTC
 <!--END_SECTION:waka-->
 
 ## GitHub 统计

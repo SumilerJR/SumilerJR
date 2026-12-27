@@ -115,38 +115,38 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Other                    8 hrs 54 mins       ██████████████████████░░░   86.36 % 
-TypeScript               1 hr 11 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.62 % 
-Markdown                 12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.02 % 
+Other                    4 hrs 52 mins       ███████████████████░░░░░░   77.58 % 
+TypeScript               1 hr 11 mins        █████░░░░░░░░░░░░░░░░░░░░   19.10 % 
+Markdown                 12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.32 % 
 
 🔥 编辑器: 
-VS Code                  10 hrs 6 mins       █████████████████████████   98.03 % 
-Antigravity              11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.81 % 
-Antigravity Desktop      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
+VS Code                  6 hrs 9 mins        █████████████████████████   98.18 % 
+Antigravity              5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.54 % 
+Antigravity Desktop      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 % 
 
 💻 操作系统: 
-Mac                      10 hrs 19 mins      █████████████████████████   100.00 % 
+Mac                      6 hrs 16 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 10 hrs 14 mins (99.32%)
+⏱ AI Coding Time: 6 hrs 12 mins (98.88%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 46,201 Input Tokens, 9,084 Output Tokens
+🔤 40,039 Input Tokens, 8,097 Output Tokens
 
-💵 $0.30 Estimated AI Cost This Week
+💵 $0.27 Estimated AI Cost This Week
 
-🧠 18 AI Sessions, 85 AI Prompts
+🧠 14 AI Sessions, 60 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 154 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
+📝 Concise Prompter — average 181 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
@@ -163,7 +163,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 26/12/2026 06:23:40 UTC
+ Last Updated on 27/12/2026 06:13:27 UTC
 <!--END_SECTION:waka-->
 
 ## GitHub 统计

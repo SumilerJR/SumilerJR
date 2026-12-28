@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:3A8DFF,50:00C2A8,100:F9A826&text=SumilerJR&fontAlignY=38&fontSize=56&fontColor=ffffff&desc=Full-Stack%20%7C%20iOS%20%26%20Flutter%20%7C%20AI%20Workflow&descAlignY=58&animation=fadeIn" alt="顶部横幅" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:3A8DFF,50:00C2A8,100:F9A826&text=SumilerJR&fontAlignY=38&fontSize=56&fontColor=ffffff&desc=Full-Stack%20%7C%20iOS%20%2F%20Flutter%20%7C%20AI%20Workflow&descAlignY=58&animation=fadeIn" alt="顶部横幅" />
 </div>
 
 <div align="center">

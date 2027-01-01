@@ -119,7 +119,7 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C069%20hrs%205%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8CHello%20World%E3%80%8D%E8%B5%B7%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-3.73%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8CHello%20World%E3%80%8D%E8%B5%B7%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-3.74%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue?style=flat)
 
 📊 **本周消耗时间** 
 
@@ -127,40 +127,40 @@
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Other                    13 hrs 35 mins      ████████████████████░░░░░   80.88 % 
-TypeScript               1 hr 47 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.67 % 
-Markdown                 45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.55 % 
-CSS                      39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.91 % 
+Other                    11 hrs 16 mins      ███████████████████████░░   91.28 % 
+CSS                      39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.32 % 
+TypeScript               23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.17 % 
+Markdown                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
 
 🔥 编辑器: 
-VS Code                  15 hrs 53 mins      ████████████████████████░   94.57 % 
-Antigravity Desktop      28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.80 % 
-Antigravity              26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
+VS Code                  11 hrs 28 mins      ███████████████████████░░   92.88 % 
+Antigravity Desktop      27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.68 % 
+Antigravity              25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.45 % 
 
 💻 操作系统: 
-Mac                      16 hrs 48 mins      █████████████████████████   100.00 % 
+Mac                      12 hrs 21 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 16 hrs 42 mins (99.41%)
+⏱ AI Coding Time: 12 hrs 19 mins (99.76%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 206,887 Input Tokens, 40,392 Output Tokens
+🔤 201,768 Input Tokens, 38,284 Output Tokens
 
-💵 $2.36 Estimated AI Cost This Week
+💵 $2.31 Estimated AI Cost This Week
 
-🧠 33 AI Sessions, 196 AI Prompts
+🧠 28 AI Sessions, 152 AI Prompts
 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 105 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
+📝 Concise Prompter — average 111 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
@@ -177,7 +177,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 31/12/2026 07:00:40 UTC
+ Last Updated on 01/01/2027 07:25:52 UTC
 <!--END_SECTION:waka-->
 
 ## GitHub 统计
